@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Warna Utama -->
+    <color name="cream">#FFF8ED</color>
+    <color name="terracotta">#E87945</color>
+    <color name="forest_green">#526B55</color>
+    <color name="soft_yellow">#F2C078</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Warna Teks -->
+    <color name="dark_brown">#352D27</color>
+    <color name="muted_brown">#8B8178</color>
+
+    <!-- Warna Komponen -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="stage_background">#FCEBD5</color>
+    <color name="checkbox_background">#FFF8ED</color>
+    <color name="button_background">#E87945</color>
+    <color name="button_text">#FFFFFF</color>
+
+    <!-- Warna Tambahan -->
+    <color name="border_color">#E8DCCB</color>
+    <color name="shadow_color">#26000000</color>
+    <color name="success_color">#526B55</color>
+
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TitleStyle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">#4A2C18</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SubtitleStyle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#8D6E63</item>
+    </style>
+
+    <style name="NameStyle">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">#4A2C18</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="NimStyle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#8D6E63</item>
+    </style>
+
+    <style name="SectionTitleStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">#2E7D32</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CheckboxStyle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#4A2C18</item>
+    </style>
+</resources>
+

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nama Aplikasi -->
+    <string name="app_name">MrPotato</string>
+
+    <!-- Judul dan Subjudul -->
+    <string name="app_title">MrPotato</string>
+
+
+    <!-- Identitas Mahasiswa -->
+    <string name="profile_name">Wa Ode Meisya Putri Annas</string>
+    <string name="profile_nim">22415066</string>
+
+    <!-- Judul Bagian -->
+    <string name="section_character">Character Preview</string>
+    <string name="section_customization">Customize Your Potato</string>
+
+    <!-- Bagian Karakter -->
+    <string name="label_body">Body</string>
+    <string name="label_arms">Arms</string>
+    <string name="label_ears">Ears</string>
+    <string name="label_eyes">Eyes</string>
+    <string name="label_eyebrows">Eyebrows</string>
+    <string name="label_glasses">Glasses</string>
+    <string name="label_hat">Hat</string>
+    <string name="label_mouth">Mouth</string>
+    <string name="label_mustache">Mustache</string>
+    <string name="label_nose">Nose</string>
+
+    <!-- Pesan Toast -->
+    <string name="toast_show">Character part shown</string>
+    <string name="toast_hide">Character part hidden</string>
+
+    <!-- Informasi Tambahan -->
+    <string name="label_profile">Student Profile</string>
+    <string name="label_creator">Created by</string>
+    <string name="label_customization_info">Choose your favorite potato accessories!</string>
+
+
+    <string name="label_shoes">Shoes</string>
+    <string name="btn_show_all">Show All</string>
+    <string name="btn_hide_all">Hide All</string>
+    <string name="app_subtitle" />
+
+
+</resources>

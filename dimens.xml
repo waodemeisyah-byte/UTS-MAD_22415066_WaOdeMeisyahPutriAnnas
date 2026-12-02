@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_padding">16dp</dimen>
+    <dimen name="card_margin">12dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="elemen_spacing">8dp</dimen>
+    <dimen name="section_spacing">16dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="stage_radius">20dp</dimen>
+    <dimen name="pill_radius">50dp</dimen>
+    <dimen name="border_width">1dp</dimen>
+    <dimen name="profil_size">64dp</dimen>
+    <dimen name="title_teks_size">22dp</dimen>
+    <dimen name="subtitle_teks_size">13sp</dimen>
+    <dimen name="name_teks_size">17sp</dimen>
+    <dimen name="nim_teks_size">13sp</dimen>
+    <dimen name="section_teks_size">18sp</dimen>
+    <dimen name="checkbox_teks_size">14sp</dimen>
+    <dimen name="button_teks_size">14sp</dimen>
+    <dimen name="badge_teks_size">13sp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_radius">12dp</dimen>
+    <dimen name="stage_padding">12dp</dimen>
+    <dimen name="checkbox_padding">8dp</dimen>
+    <dimen name="panel_spacing">12dp</dimen>
+
+
+</resources>
